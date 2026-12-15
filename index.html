@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080b10" />
+  <meta name="description" content="Devarakonda Gohit — AI/ML developer, software engineer, and robotics enthusiast." />
+  <title>Devarakonda Gohit — Intelligence, Engineered</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="immersive.css" />
+  <link rel="stylesheet" href="refined.css" />
+  <script src="app.js" defer></script>
+  <script src="scene.js" defer></script>
+  <script src="neural-background.js" defer></script>
+</head>
+<body>
+  <canvas id="neural-background" aria-hidden="true"></canvas>
+  <button class="background-motion-toggle" type="button" aria-pressed="false" aria-controls="neural-background">Pause background</button>
+  <div class="ambient-noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Devarakonda Gohit home"><span class="brand-mark">DG<span></span></span><span class="brand-copy">GOHIT<span>AI × ROBOTICS</span></span></a>
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+      <a class="active" href="#home" aria-current="page">Home</a><a href="#projects">Projects</a><a href="#internship">Internship</a><a href="#experience">Experience</a><a href="#achievements">Achievements</a>
+    </nav>
+    <div class="header-actions"><a class="contact-link" href="#contact"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="m3 5 7 5 7-5" stroke="currentColor" stroke-width="1.4"/></svg>Let’s talk</a><button class="menu-toggle" aria-label="Open navigation" aria-controls="main-navigation" aria-expanded="false"><i></i><i></i></button></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="hero-identity">
+        <div class="eyebrow"><span class="pulse-dot"></span> AI / SOFTWARE / ROBOTICS <span class="eyebrow-line"></span> <span class="mono">DIGITAL × PHYSICAL</span></div>
+        <h1 id="hero-title"><span class="hero-surname">Devarakonda</span><span class="hero-given-name">Gohit<span class="title-period">.</span></span></h1>
+        <p class="hero-statement">Building <span>Intelligence.</span><br />Engineering <span>Reality.</span></p>
+        <p class="hero-subtitle">AI/ML Developer <b>|</b> Software Engineer <b>|</b> Robotics Enthusiast</p>
+        <div class="hero-ctas"><a class="button button-primary" href="#projects">Explore projects</a><a class="button button-quiet" href="#contact">Contact me</a></div>
+        </div>
+        <div class="hero-introduction" aria-label="About me">
+          <span class="introduction-label mono">INTRODUCTION</span>
+          <p>I'm a third-year Artificial Intelligence and Machine Learning undergraduate at Aditya University, passionate about robotics, autonomous systems, and software engineering.</p>
+          <p>I enjoy transforming ideas into intelligent applications and robotic systems, combining AI with real-world engineering to solve meaningful problems.</p>
+          <a class="about-skills-link" href="#about">More about me</a>
+        </div>
+      </div>
+      <div class="scroll-cue"><span class="scroll-line"></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <div><div class="eyebrow">01 — ABOUT ME</div><h2 id="about-title">Curiosity. Creativity.<br /><span>Engineering.</span></h2></div>
+      </div>
+      <div class="about-layout">
+        <div class="about-story">
+          <p>I'm an aspiring engineer with a deep passion for artificial intelligence, robotics and emerging technologies. I enjoy exploring how intelligent software and physical machines can work together to solve real-world challenges.</p>
+          <p>My journey involves building innovative applications, developing autonomous robotic systems, participating in technical competitions and continuously exploring new technologies.</p>
+          <a class="about-skills-link" href="#skills">Explore my technical skills</a>
+        </div>
+        <dl class="about-facts">
+          <div><dt>EDUCATION</dt><dd>B.Tech — AI &amp; ML<small>Aditya University</small></dd></div>
+          <div><dt>ACADEMIC PERIOD</dt><dd>2024 – 2028<small>Undergraduate</small></dd></div>
+          <div><dt>PRIMARY INTEREST</dt><dd>Robotics &amp; AI</dd></div>
+          <div><dt>LOCATION</dt><dd>Andhra Pradesh, India</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section technical-skills-section" id="skills" aria-labelledby="technical-skills-title">
+      <div class="section-heading"><div><div class="eyebrow">TECHNICAL SKILLS</div><h2 id="technical-skills-title">The tools behind<br /><span>the ideas.</span></h2></div><p class="section-aside">A growing toolkit for intelligent software<br />and real-world engineering.</p></div>
+      <div class="technical-skills-grid" id="technical-skills-grid"></div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading"><div><div class="eyebrow"><span class="pulse-dot"></span> SELECTED WORK <span class="mono">/ INTERACTIVE GALLERY</span></div><h2>Built to <span>make a difference.</span></h2></div><p class="section-aside">Intelligence, software, and engineered systems.<br />One connected discipline.</p></div>
+      <div class="project-controls"><div class="filter-group" role="group" aria-label="Filter projects"><button class="filter-chip selected" data-filter="all">All projects <span>06</span></button><button class="filter-chip" data-filter="software">Software <span>04</span></button><button class="filter-chip" data-filter="robotics">Robotics <span>02</span></button></div><span class="mono project-count">SHOWING <b>06</b> / 06</span></div>
+      <div class="project-stage" role="region" aria-roledescription="carousel" aria-label="Project gallery"><div class="stage-floor" aria-hidden="true"></div><div class="stage-halo" aria-hidden="true"></div><div class="project-grid" id="project-grid"></div><div class="stage-hint mono"><span class="drag-icon">⟷</span> SWIPE OR DRAG TO EXPLORE · CLICK TO DISCOVER</div></div>
+      <div class="carousel-console"><div class="carousel-caption"><span class="carousel-position mono">01 / 06</span><span class="carousel-project-name" aria-live="polite">BlogPosting</span></div><div class="carousel-dots"></div><div class="carousel-actions"><button class="autoplay-toggle" aria-pressed="true">Pause motion</button><button class="carousel-prev" aria-label="Previous project">‹</button><button class="carousel-next" aria-label="Next project">›</button></div></div>
+    </section>
+
+    <section class="section internships-section" id="internship" aria-labelledby="internships-title">
+      <div class="section-heading"><div><div class="eyebrow">INTERNSHIPS</div><h2 id="internships-title">Experience in practice.<br /><span>Built beyond the classroom.</span></h2></div><p class="section-aside">Two completed internships in 2026,<br />from full stack development to healthcare.</p></div>
+      <div class="completed-internships">
+        <article class="internship-card">
+          <div class="internship-card-top"><time datetime="2026-07">JULY 2026</time><span class="internship-completed">COMPLETED</span></div>
+          <h3>Sankurathri Foundation</h3>
+          <p class="internship-location">Kakinada, Andhra Pradesh</p>
+          <p class="internship-role">Appointment Booking System Development</p>
+          <p class="internship-description">Developed a doctor appointment booking system for Srikiran Institute of Ophthalmology at the foundation, connecting patient scheduling with reception, doctor, and administration workflows.</p>
+          <div class="internship-stack"><span>Next.js</span><span>TypeScript</span><span>Express</span><span>MySQL</span></div>
+          <a class="internship-project-link" href="https://github.com/GOHIT11/appointment-booking-system-sankurathri-foundation" target="_blank" rel="noopener noreferrer">View project on GitHub</a>
+        </article>
+        <article class="internship-card">
+          <div class="internship-card-top"><span><time datetime="2026-05">MAY</time> – <time datetime="2026-06">JUNE 2026</time></span><span class="internship-completed">COMPLETED</span></div>
+          <h3>Technical Hub</h3>
+          <p class="internship-role">Full Stack Developer</p>
+          <p class="internship-description">Completed a full stack development internship, gaining practical experience working across frontend and backend development.</p>
+          <div class="internship-stack"><span>Full Stack Development</span><span>Frontend</span><span>Backend</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience">
+      <div class="section-heading"><div><div class="eyebrow"><span class="pulse-dot"></span> EXPERIENCE <span class="mono">/ LEARNING IN MOTION</span></div><h2>Where ideas meet <span>execution.</span></h2></div><p class="section-aside">Hands-on experience built through<br />teams, competition, and community.</p></div>
+      <div class="experience-layout"><div class="experience-rail"><span class="rail-label mono">FIELD LOG / ACTIVITIES</span><span class="rail-path"></span><div class="rail-marker"></div><span class="rail-end mono">EXPERIENCE</span></div><div class="timeline" id="timeline"></div></div>
+    </section>
+
+    <section class="section achievement-section" id="achievements">
+      <div class="section-heading"><div><div class="eyebrow"><span class="pulse-dot"></span> ACHIEVEMENTS <span class="mono">/ RECOGNITION</span></div><h2>Milestones, <span>earned.</span></h2></div><p class="section-aside">Recognition for building, competing,<br />and thinking differently.</p></div>
+      <div class="achievement-grid" id="achievement-grid"></div>
+    </section>
+
+    <section class="section opportunity-section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="opportunity-panel"><div class="opportunity-bg" aria-hidden="true"></div><div class="opportunity-top"><div class="eyebrow"><span class="pulse-dot"></span> AVAILABLE FOR WHAT'S NEXT</div><div class="availability-pill"><span></span> OPEN TO INTERNSHIP OPPORTUNITIES</div></div><div class="opportunity-main"><div class="opportunity-copy"><h2 id="contact-title">LET'S BUILD<br />SOMETHING<br /><span>THAT MATTERS.</span></h2><p>I’m looking for opportunities to turn thoughtful engineering into technology with real-world impact.</p><div class="opportunity-ctas"><a class="button button-primary" href="#projects">Explore my work</a><a class="button button-outline" href="mailto:gohitdevarakoda2007@gmail.com">Contact me <span>↗</span></a></div></div><div class="profile-card"><div class="profile-top"><span class="mono">ENGINEER PROFILE</span><span class="profile-id mono">DG—01</span></div><div class="profile-name">Devarakonda Gohit</div><div class="profile-degree">B.Tech · Artificial Intelligence &amp; Machine Learning<br />Aditya University · 2024—2028</div><div class="profile-divider" style="margin-top:20px"></div><div class="skills-label mono">INTERESTS &amp; SKILLS</div><div class="skills-list"><span>AI / ML</span><span>Python</span><span>Backend</span><span>Software Engineering</span><span>Robotics Software</span><span>Autonomous Systems</span><span>ROS 2</span></div></div></div><div class="opportunity-footer"><div class="footer-achievement"><span class="trophy">✳</span><span><b>4TH PLACE</b><small>GFG × Google Cloud Hackathon · 148 teams</small></span></div><div class="social-links"><a href="https://github.com/GOHIT11" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a><a href="https://www.linkedin.com/in/gohit-devarakonda-6b22a5333/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a><a href="mailto:gohitdevarakoda2007@gmail.com">Email <span>↗</span></a></div></div></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">DG<span></span></span><span class="brand-copy">GOHIT<span>AI × ROBOTICS</span></span></a><p>Building intelligence.<br />Engineering reality.</p><span class="mono footer-note">DESIGNED &amp; ENGINEERED WITH INTENT · 2026</span><a class="back-top mono" href="#home">BACK TO TOP ↑</a></footer>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title"><form method="dialog"><button class="dialog-close" aria-label="Close project details">×</button></form><div class="dialog-art" id="dialog-art"><canvas class="project-3d" data-scene="farm" aria-label="Rotating project representation"></canvas><span class="model-caption mono">3D CONCEPT VISUALIZATION</span><div class="delivery-scene-key" id="dialog-delivery-key" hidden aria-hidden="true"><span>HARDWARE BOT</span><span>OPERATOR APPLICATION</span></div></div><div class="dialog-content"><div class="eyebrow" id="dialog-category"></div><h2 id="dialog-title"></h2><p id="dialog-description"></p><p id="dialog-repository-note" hidden></p><div id="dialog-highlights" hidden></div><div class="dialog-tech" id="dialog-tech"></div><div class="dialog-status" id="dialog-status"></div><div class="dialog-links" id="dialog-links"></div></div></dialog>
+</body>
+</html>
